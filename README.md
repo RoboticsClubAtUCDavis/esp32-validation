@@ -172,13 +172,8 @@ automated-hardware-validation/
 These objectives are preliminary engineering targets.
 Experimental results will be published as development progresses.
 
-## Author
+## Authors
 
 **Zain Mustafa**
-
-Electrical Engineering & Computer Engineering  
-University of California, Davis
-
 - [GitHub](https://github.com/ZainMGit)
 - [LinkedIn](https://www.linkedin.com/in/zain-a-mustafa/)
-- [Portfolio](https://zainlink.com/portfolio)
