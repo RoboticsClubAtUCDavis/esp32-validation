@@ -37,7 +37,10 @@ flowchart TD
     B --> G[Web Dashboard]
     B --> H[Automated Test Reports]
 ```
-
+## Required Hardware
+- 2x 4.7 kΩ resistors
+- 2x ESP32 Devboards
+- 1x Jetson Nano
 ## Planned Features
 
 - Automated microcontroller discovery and identification
