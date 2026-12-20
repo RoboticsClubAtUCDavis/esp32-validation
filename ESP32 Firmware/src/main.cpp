@@ -4,12 +4,33 @@
 int myFunction(int, int);
 
 void setup() {
-  // put your setup code here, to run once:
-  int result = myFunction(2, 3);
+  Serial.begin(115200);
+  Serial.println("ESP 32 CONNECTED");
+
 }
 
+
+
+String command;
 void loop() {
-  // put your main code here, to run repeatedly:
+  delay(1000);
+
+
+  if (Serial.available() > 0) {
+    command = Serial.readStringUntil('\n');
+    command.trim();
+  }
+
+  if (command == "PING") {
+    Serial.println("PONG"); 
+  }
+  else {
+    Serial.println("ERROR");
+  }
+
+
+
+
 }
 
 // put function definitions here:
