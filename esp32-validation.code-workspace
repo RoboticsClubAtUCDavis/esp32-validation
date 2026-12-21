@@ -5,6 +5,10 @@
 		},
 		{
 			"path": "firmware/reference"
+		},
+		{
+			"name": "DUT",
+			"path": "firmware/DUT"
 		}
 	],
 	"settings": {}
